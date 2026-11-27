@@ -767,3 +767,9 @@ transition: 0.3s;
 background: #1d4ed8;
 transform: translateY(-3px);
 }
+.site-logo {
+    width: 180px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+}
