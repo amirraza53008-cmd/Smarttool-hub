@@ -773,3 +773,10 @@ transform: translateY(-3px);
     object-fit: contain;
     display: block;
 }
+.site-logo {
+    width: 140px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+}
